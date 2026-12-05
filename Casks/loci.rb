@@ -1,8 +1,8 @@
 cask "loci" do
-  version "2.1.9"
-  sha256 "21e7c64d2bc4242e150e69c9ed3c0268e9f8f3659baf2fba6436eefc2d7f3ca4"
+  version "2.2.0"
+  sha256 "58a0fec4b65033e29794fd1367c150c0e459bd06ef2fdba1a74ad7b0c2627875"
 
-  url "https://akregqxqe8wb6ueu.public.blob.vercel-storage.com/mac/#{version}/#{version}/Loci-21e7c64d2bc4242e150e69c9ed3c0268e9f8f3659baf2fba6436eefc2d7f3ca4.dmg"
+  url "https://akregqxqe8wb6ueu.public.blob.vercel-storage.com/mac/#{version}/#{version}/Loci-58a0fec4b65033e29794fd1367c150c0e459bd06ef2fdba1a74ad7b0c2627875.dmg"
   name "Loci"
   desc "Private AI assistant that runs models locally"
   homepage "https://askloci.ai/"
